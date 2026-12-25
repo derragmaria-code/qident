@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite qident if you use these diagnostics in your research."
+title: "qident: Quantitative identifiability in neural representations"
+type: software
+authors:
+  - family-names: Derrag
+    given-names: Mariya
+version: 0.1.0
+keywords:
+  - identifiability
+  - representation learning
+  - sparse interventions
+  - Jacobian conditioning
