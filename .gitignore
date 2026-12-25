@@ -1,0 +1,29 @@
+# Python, build output and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage*
+htmlcov/
+.ipynb_checkpoints/
+# Local credentials and editor settings
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Research inputs, runs and model weights
+data/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npz
