@@ -6,6 +6,8 @@ authors:
   - family-names: Derrag
     given-names: Mariya
 version: 0.1.0
+license: MIT
+repository-code: "https://github.com/derragmaria-code/qident"
 keywords:
   - identifiability
   - representation learning

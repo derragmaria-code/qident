@@ -1,6 +1,6 @@
 # Diagnostic reference
 
-[Back to the quickstart](../README.md)
+[Quickstart](../README.md#run-your-first-diagnostic) · [Manuscript results and functions](../README.md#research-context)
 
 ## Choose the input you have
 
@@ -177,5 +177,5 @@ threshold table, finite enumeration, inequality endpoints, separate
 permutations, object shifts, calibration, singular cases and the supplement's
 grid formulas on synthetic tensors. This package evaluates supplied codes
 and derivatives. It does not train networks or claim to reproduce the
-reported trained checkpoints. No publication or redistribution license is
-assumed.
+reported trained checkpoints. The software is available under the
+[MIT License](../LICENSE).

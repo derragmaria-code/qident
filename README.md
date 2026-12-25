@@ -10,7 +10,7 @@ But what if two different factors always activate **the same coordinate**?
 a consistent one-to-one assignment. It also measures whether a coordinate
 keeps its meaning across objects.
 
-[Worked notebook](examples/Getting_started.ipynb) · [Diagnostic reference](docs/diagnostics.md) · [Citation](CITATION.cff)
+[Install](#installation) · [Worked notebook](examples/Getting_started.ipynb) · [Diagnostic reference](docs/diagnostics.md) · [Citation](CITATION.cff) · [MIT License](LICENSE)
 
 ![As n grows, the estimated sparse-change loss approaches zero while the assignment cost approaches 0.5. The exact approximation error stays at 0.5.](docs/counterexample.png)
 
@@ -18,14 +18,21 @@ In this smooth, invertible example the coordinates are standardized. At
 $n=1024$, the simulated sparse-change loss is only **0.00674**, yet the
 optimal approximation error is **0.5**. [Reproduce the simulation](examples/counterexample.py).
 
-## Run your first diagnostic
+## Installation
 
-From the repository root, install the local package and run the example.
+With Python 3.10 or later and Git installed, install directly from GitHub.
+
+```sh
+pip install git+https://github.com/derragmaria-code/qident.git
+```
+
+If you already cloned the repository, run this from its root instead.
 
 ```sh
 python -m pip install .
-python examples/quickstart.py
 ```
+
+## Run your first diagnostic
 
 No dataset, trained model or GPU is needed.
 
@@ -101,6 +108,14 @@ Derrag Mariya (2026). *Quantitative Identifiability in Neural Representations:
 Sparsity, Geometric Conditioning and Differential Operator Constraints.*
 Research manuscript, 25 December 2026.
 
-This repository implements evaluation diagnostics from the manuscript.
-It contains synthetic examples and no trained checkpoints. See the
-[reference](docs/diagnostics.md) for normalizations and assumptions.
+The result numbers below refer to the 25 December 2026 manuscript.
+The [diagnostic reference](docs/diagnostics.md) explains the assumptions
+and normalization for each calculation.
+
+| Manuscript result | Python entry point | What it computes |
+|---|---|---|
+| Theorem 1 | `qi.pairs`, `qi.grid` | Two-sided error bounds from sparse changes and assignment cost |
+| Theorem 2 and Corollary 5 | `qi.threshold`, `qi.geometric_bounds` | Sufficient threshold and population Spearman guarantee |
+| Proposition 6 | [Counterexample](examples/counterexample.py) | Simulated sparse loss and assignment cost for the standardized example |
+| Theorem 7 and Corollary 8 | `qi.grid`, `qi.alignment_energy` | Conditional and global errors on a grid, plus cross-object alignment energy |
+| Proposition 9 | `qi.jacobian` | Estimated Poincaré bound from physical off-axis derivative energy |
